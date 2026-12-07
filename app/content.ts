@@ -71,7 +71,7 @@ export type InfoCard = {
 export const practical: InfoCard[] = [
   {
     title: "Reise og parkering",
-    text: "Vielsen er i Kongshavn kapell, Fv193 53, 4812 Kongshavn, kl. 13:30. Det er god plass til å parkere rett utenfor kapellet. Festen er på Kokkeplassen, Vesterveien 134, 4817 His, der det også er god plass til å parkere bil. [Eventuell transport fra kapellet til Kokkeplassen.]",
+    text: "Vielsen er i Kongshavn kapell, Fv193 53, 4812 Kongshavn, kl. 13:30. Det er god plass til å parkere rett utenfor kapellet. Festen er på Kokkeplassen, Vesterveien 134, 4817 His, der det også er god plass til å parkere bil. Det er ikke felles transport mellom kapellet og Kokkeplassen, så hver enkelt må selv komme seg videre fra vielsen til festen.",
     link: { label: "Veibeskrivelse til Kongshavn kapell", href: ceremony.mapsUrl },
     links: [{ label: "Veibeskrivelse til Kokkeplassen", href: venue.mapsUrl }],
   },
