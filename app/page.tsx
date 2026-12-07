@@ -143,6 +143,13 @@ export default function Home() {
               </h2>
               <p className="ceremony-place">{ceremony.place}, Arendal</p>
               <p>{ceremony.intro}</p>
+              <p>
+                {ceremony.name}
+                <br />
+                {ceremony.street}
+                <br />
+                {ceremony.postal}
+              </p>
             </div>
             <div className="ceremony-actions">
               <a href={ceremony.mapsUrl} className="btn btn-ghost-light" target="_blank" rel="noopener noreferrer">

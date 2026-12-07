@@ -13,8 +13,10 @@ export const wedding = {
 export const ceremony = {
   name: "Kongshavn kapell",
   place: "Kongshavn, Tromøy",
+  street: "Fv193 53",
+  postal: "4812 Kongshavn",
   time: "13:30",
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kongshavn%20kapell%2C%20Trom%C3%B8y%2C%20Arendal",
+  mapsUrl: "https://www.google.com/maps/place//data=!4m2!3m1!1s0x4647be296db2df65:0x27b3529c78e7d3b8",
   intro:
     "Vi sier ja i Kongshavn kapell, et koselig tømmerkapell fra 1921 på østre Tromøy. Vielsen utføres av varaordfører i Arendal, Inger Brokka de Ruiter.",
 };
@@ -27,7 +29,7 @@ export const venue = {
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Kokkeplassen%2C%20Vesterveien%20134%2C%204817%20His",
   intro:
-    "Etter vielsen drar vi videre til Kokkeplassen, der vi feirer med mat, taler og dans til langt på natt. [Et par setninger om stedet og hvorfor dere valgte det.]",
+    "Kokkeplassen er en fredet lystgård på Hisøy i Arendal, idyllisk plassert ved Nidelva. Her feirer vi videre etter vielsen – med god mat, taler og dans til langt på natt.",
 };
 
 export const welcomeText =
@@ -69,7 +71,7 @@ export type InfoCard = {
 export const practical: InfoCard[] = [
   {
     title: "Reise og parkering",
-    text: "Vielsen er i Kongshavn kapell på Tromøy kl. 13:30. Festen er på Kokkeplassen, Vesterveien 134, 4817 His, der det er god plass til å parkere bil. [Info om parkering ved kapellet og eventuell transport fra kapellet til Kokkeplassen.]",
+    text: "Vielsen er i Kongshavn kapell, Fv193 53, 4812 Kongshavn, kl. 13:30. Festen er på Kokkeplassen, Vesterveien 134, 4817 His, der det er god plass til å parkere bil. [Info om parkering ved kapellet og eventuell transport fra kapellet til Kokkeplassen.]",
     link: { label: "Veibeskrivelse til Kongshavn kapell", href: ceremony.mapsUrl },
     links: [{ label: "Veibeskrivelse til Kokkeplassen", href: venue.mapsUrl }],
   },
