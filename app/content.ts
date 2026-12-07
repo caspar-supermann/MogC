@@ -25,6 +25,7 @@ export const venue = {
   name: "Kokkeplassen",
   street: "Vesterveien 134",
   postal: "4817 His",
+  time: "16:30",
   website: "https://www.kokkeplassengard.no/",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Kokkeplassen%2C%20Vesterveien%20134%2C%204817%20His",
@@ -37,7 +38,7 @@ export const welcomeText =
 
 export const program = [
   { time: "13:30", title: "Vielse", text: "I Kongshavn kapell på Tromøy. Seremonien utføres av varaordfører i Arendal, Inger Brokka de Ruiter." },
-  { time: "[kl.]", title: "Mottakelse", text: "[Bobler, mingling og bilder med brudeparet.]" },
+  { time: "16:30", title: "Mottakelse", text: "Festen starter på Kokkeplassen. [Bobler, mingling og bilder med brudeparet.]" },
   { time: "[kl.]", title: "Middag", text: "Tre retters middag og taler. Se menyen under." },
   { time: "[kl.]", title: "Fest", text: "[Brudevals, dans og nattmat.]" },
 ];

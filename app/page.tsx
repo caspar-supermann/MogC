@@ -168,7 +168,10 @@ export default function Home() {
           <div className="container venue-divider" aria-hidden="true" />
           <div className="container venue-inner">
             <div className="venue-text">
-              <p className="eyebrow">Festen</p>
+              <div className="ceremony-time">
+                <span className="eyebrow">Festen</span>
+                <span className="ceremony-clock">kl. {venue.time}</span>
+              </div>
               <h3 className="venue-title">{venue.name}, Arendal</h3>
               <p>{venue.intro}</p>
               <p>
