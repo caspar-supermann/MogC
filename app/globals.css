@@ -808,46 +808,47 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 24px 56px;
+  gap: 56px;
+}
+.ceremony-body {
+  flex: 1 1 420px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.ceremony-body p {
+  margin: 0;
+  color: #f1eedf;
+}
+.ceremony-photo {
+  object-position: center 40%;
 }
 .ceremony-time {
-  flex: 0 0 auto;
+  align-self: flex-start;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  width: 180px;
-  height: 180px;
+  width: 150px;
+  height: 150px;
   border: 1px solid rgba(244, 205, 184, 0.6);
   border-radius: 50%;
   text-align: center;
+  margin-bottom: 8px;
 }
 .ceremony-time .eyebrow {
   color: var(--peach-light);
 }
 .ceremony-clock {
   font-family: var(--serif);
-  font-size: 2.6rem;
+  font-size: 2.2rem;
   line-height: 1.1;
-}
-.ceremony-text {
-  flex: 1 1 380px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-.ceremony-text p {
-  margin: 0;
-  color: #f1eedf;
 }
 .ceremony-place {
   font-size: 0.85rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   font-weight: 400;
-}
-.ceremony-actions .btn {
-  font-size: 0.8rem;
 }
 .venue-divider {
   height: 1px;
@@ -859,11 +860,11 @@ button {
 }
 @media (max-width: 600px) {
   .ceremony-time {
-    width: 140px;
-    height: 140px;
+    width: 130px;
+    height: 130px;
   }
   .ceremony-clock {
-    font-size: 2rem;
+    font-size: 1.9rem;
   }
   .venue-divider {
     margin-top: 48px;

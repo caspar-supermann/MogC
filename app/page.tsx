@@ -133,11 +133,19 @@ export default function Home() {
 
         <section id="stedet" className="venue" aria-labelledby="stedet-tittel">
           <div className="container ceremony">
-            <div className="ceremony-time">
-              <span className="eyebrow">Vielsen</span>
-              <span className="ceremony-clock">kl. {ceremony.time}</span>
-            </div>
-            <div className="ceremony-text">
+            <Image
+              src="/images/kapell.jpg"
+              alt="Kongshavn kapell – et hvitt trekapell med spir, omgitt av grønne trær"
+              width={678}
+              height={452}
+              sizes="(max-width: 900px) 100vw, 560px"
+              className="venue-photo ceremony-photo"
+            />
+            <div className="ceremony-body">
+              <div className="ceremony-time">
+                <span className="eyebrow">Vielsen</span>
+                <span className="ceremony-clock">kl. {ceremony.time}</span>
+              </div>
               <h2 id="stedet-tittel" className="venue-title">
                 {ceremony.name}
               </h2>
@@ -150,11 +158,11 @@ export default function Home() {
                 <br />
                 {ceremony.postal}
               </p>
-            </div>
-            <div className="ceremony-actions">
-              <a href={ceremony.mapsUrl} className="btn btn-ghost-light" target="_blank" rel="noopener noreferrer">
-                Vis i kart
-              </a>
+              <div className="venue-actions">
+                <a href={ceremony.mapsUrl} className="btn btn-ghost-light" target="_blank" rel="noopener noreferrer">
+                  Vis i kart
+                </a>
+              </div>
             </div>
           </div>
           <div className="container venue-divider" aria-hidden="true" />
