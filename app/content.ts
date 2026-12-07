@@ -13,7 +13,7 @@ export const wedding = {
 export const ceremony = {
   name: "Kongshavn kapell",
   place: "Kongshavn, Tromøy",
-  street: "Fv193 53",
+  street: "Østre Tromøyvei 380",
   postal: "4812 Kongshavn",
   time: "13:30",
   mapsUrl: "https://www.google.com/maps/place//data=!4m2!3m1!1s0x4647be296db2df65:0x27b3529c78e7d3b8",
@@ -71,7 +71,7 @@ export type InfoCard = {
 export const practical: InfoCard[] = [
   {
     title: "Reise og parkering",
-    text: "Vielsen er i Kongshavn kapell, Fv193 53, 4812 Kongshavn, kl. 13:30. Det er god plass til å parkere rett utenfor kapellet. Festen er på Kokkeplassen, Vesterveien 134, 4817 His, der det også er god plass til å parkere bil. Det er ikke felles transport mellom kapellet og Kokkeplassen, så hver enkelt må selv komme seg videre fra vielsen til festen.",
+    text: "Vielsen er i Kongshavn kapell, Østre Tromøyvei 380, 4812 Kongshavn, kl. 13:30. Det er god plass til å parkere rett utenfor kapellet. Festen er på Kokkeplassen, Vesterveien 134, 4817 His, der det også er god plass til å parkere bil. Det er ikke felles transport mellom kapellet og Kokkeplassen, så hver enkelt må selv komme seg videre fra vielsen til festen.",
     link: { label: "Veibeskrivelse til Kongshavn kapell", href: ceremony.mapsUrl },
     links: [{ label: "Veibeskrivelse til Kokkeplassen", href: venue.mapsUrl }],
   },
