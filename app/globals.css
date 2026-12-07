@@ -802,3 +802,71 @@ button {
     height: 240px;
   }
 }
+
+/* Vielsen (i Stedet-seksjonen) */
+.ceremony {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px 56px;
+}
+.ceremony-time {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(244, 205, 184, 0.6);
+  border-radius: 50%;
+  text-align: center;
+}
+.ceremony-time .eyebrow {
+  color: var(--peach-light);
+}
+.ceremony-clock {
+  font-family: var(--serif);
+  font-size: 2.6rem;
+  line-height: 1.1;
+}
+.ceremony-text {
+  flex: 1 1 380px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.ceremony-text p {
+  margin: 0;
+  color: #f1eedf;
+}
+.ceremony-place {
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+.ceremony-actions .btn {
+  font-size: 0.8rem;
+}
+.venue-divider {
+  height: 1px;
+  background: rgba(251, 247, 240, 0.25);
+  margin-top: 64px;
+  margin-bottom: 64px;
+  padding: 0;
+  max-width: 1152px;
+}
+@media (max-width: 600px) {
+  .ceremony-time {
+    width: 140px;
+    height: 140px;
+  }
+  .ceremony-clock {
+    font-size: 2rem;
+  }
+  .venue-divider {
+    margin-top: 48px;
+    margin-bottom: 48px;
+  }
+}

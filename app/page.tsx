@@ -4,6 +4,7 @@ import Mosaic from "./components/Mosaic";
 import Rsvp from "./components/Rsvp";
 import {
   about,
+  ceremony,
   gallery,
   menu,
   practical,
@@ -71,7 +72,7 @@ export default function Home() {
             className="hero-monogram"
           />
           <p className="hero-date">
-            {wedding.dateLong} · {venue.name}, Arendal
+            {wedding.dateLong} · Arendal
           </p>
           <Countdown dateISO={wedding.dateISO} />
           <div className="hero-actions">
@@ -131,12 +132,29 @@ export default function Home() {
         </section>
 
         <section id="stedet" className="venue" aria-labelledby="stedet-tittel">
+          <div className="container ceremony">
+            <div className="ceremony-time">
+              <span className="eyebrow">Vielsen</span>
+              <span className="ceremony-clock">kl. {ceremony.time}</span>
+            </div>
+            <div className="ceremony-text">
+              <h2 id="stedet-tittel" className="venue-title">
+                {ceremony.name}
+              </h2>
+              <p className="ceremony-place">{ceremony.place}, Arendal</p>
+              <p>{ceremony.intro}</p>
+            </div>
+            <div className="ceremony-actions">
+              <a href={ceremony.mapsUrl} className="btn btn-ghost-light" target="_blank" rel="noopener noreferrer">
+                Vis i kart
+              </a>
+            </div>
+          </div>
+          <div className="container venue-divider" aria-hidden="true" />
           <div className="container venue-inner">
             <div className="venue-text">
-              <p className="eyebrow">Vielse og fest</p>
-              <h2 id="stedet-tittel" className="venue-title">
-                {venue.name}, Arendal
-              </h2>
+              <p className="eyebrow">Festen</p>
+              <h3 className="venue-title">{venue.name}, Arendal</h3>
               <p>{venue.intro}</p>
               <p>
                 {venue.name}
@@ -183,6 +201,11 @@ export default function Home() {
                       {c.link.label}
                     </a>
                   )}
+                  {c.links?.map((l) => (
+                    <a key={l.href} href={l.href} target="_blank" rel="noopener noreferrer">
+                      {l.label}
+                    </a>
+                  ))}
                 </div>
               ))}
             </div>

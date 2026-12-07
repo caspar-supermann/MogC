@@ -10,6 +10,15 @@ export const wedding = {
   rsvpDeadline: "[dato]",
 };
 
+export const ceremony = {
+  name: "Kongshavn kapell",
+  place: "Kongshavn, Tromøy",
+  time: "13:30",
+  mapsUrl: "https://www.google.com/maps/search/?api=1&query=Kongshavn%20kapell%2C%20Trom%C3%B8y%2C%20Arendal",
+  intro:
+    "Vi sier ja i Kongshavn kapell, et koselig tømmerkapell fra 1921 på østre Tromøy. Vielsen utføres av varaordfører i Arendal, Inger Brokka de Ruiter.",
+};
+
 export const venue = {
   name: "Kokkeplassen",
   street: "Vesterveien 134",
@@ -18,14 +27,14 @@ export const venue = {
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Kokkeplassen%2C%20Vesterveien%20134%2C%204817%20His",
   intro:
-    "Hele dagen – fra vielse til siste dans – feirer vi på Kokkeplassen. [Et par setninger om stedet og hvorfor dere valgte det.]",
+    "Etter vielsen drar vi videre til Kokkeplassen, der vi feirer med mat, taler og dans til langt på natt. [Et par setninger om stedet og hvorfor dere valgte det.]",
 };
 
 export const welcomeText =
-  "Det som startet med en motorsykkeltur til Arendal, ender med et ja på samme kant av landet. Den 4. september samler vi alle vi er glade i på Kokkeplassen – til vielse, god mat, varme taler, mye latter og dans til langt på natt. Her finner du alt du trenger å vite. Vi gleder oss vilt til å feire med deg!";
+  "Det som startet med en motorsykkeltur til Arendal, ender med et ja på samme kant av landet. Den 4. september sier vi ja i Kongshavn kapell, og så samler vi alle vi er glade i på Kokkeplassen – til god mat, varme taler, mye latter og dans til langt på natt. Her finner du alt du trenger å vite. Vi gleder oss vilt til å feire med deg!";
 
 export const program = [
-  { time: "[kl.]", title: "Vielse", text: "Seremonien holdes på Kokkeplassen og utføres av varaordfører i Arendal, Inger Brokka de Ruiter. [Kort beskrivelse – ute/inne, hvor gjestene samles.]" },
+  { time: "13:30", title: "Vielse", text: "I Kongshavn kapell på Tromøy. Seremonien utføres av varaordfører i Arendal, Inger Brokka de Ruiter." },
   { time: "[kl.]", title: "Mottakelse", text: "[Bobler, mingling og bilder med brudeparet.]" },
   { time: "[kl.]", title: "Middag", text: "Tre retters middag og taler. Se menyen under." },
   { time: "[kl.]", title: "Fest", text: "[Brudevals, dans og nattmat.]" },
@@ -50,13 +59,19 @@ export const menu = [
   },
 ];
 
-export type InfoCard = { title: string; text: string; link?: { label: string; href: string } };
+export type InfoCard = {
+  title: string;
+  text: string;
+  link?: { label: string; href: string };
+  links?: { label: string; href: string }[];
+};
 
 export const practical: InfoCard[] = [
   {
     title: "Reise og parkering",
-    text: "Adressen er Kokkeplassen, Vesterveien 134, 4817 His. Det er god plass til å parkere bil ved lokalet. [Eventuelt info om taxi eller felles transport fra sentrum.]",
-    link: { label: "Vis veibeskrivelse", href: venue.mapsUrl },
+    text: "Vielsen er i Kongshavn kapell på Tromøy kl. 13:30. Festen er på Kokkeplassen, Vesterveien 134, 4817 His, der det er god plass til å parkere bil. [Info om parkering ved kapellet og eventuell transport fra kapellet til Kokkeplassen.]",
+    link: { label: "Veibeskrivelse til Kongshavn kapell", href: ceremony.mapsUrl },
+    links: [{ label: "Veibeskrivelse til Kokkeplassen", href: venue.mapsUrl }],
   },
   {
     title: "Overnatting",
